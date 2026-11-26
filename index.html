@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopZone - Online Store</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+font-family:Arial,sans-serif;
+background:#f4f6f9;
+color:#222;
+}
+header{
+background:#172554;
+color:white;
+padding:22px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+header h1{
+color:#facc15;
+}
+nav a{
+color:white;
+text-decoration:none;
+margin-left:18px;
+}
+nav a:hover{
+color:#facc15;
+}
+.hero{
+background:#dbeafe;
+text-align:center;
+padding:65px 15px;
+}
+.hero h2{
+font-size:36px;
+margin-bottom:15px;
+color:#172554;
+}
+.hero p{
+color:#475569;
+}
+.categories{
+text-align:center;
+padding:35px 10px;
+}
+.categories span{
+display:inline-block;
+background:#172554;
+color:white;
+padding:12px 22px;
+margin:7px;
+border-radius:20px;
+}
+.products{
+padding:30px 8%;
+}
+.products h2{
+text-align:center;
+margin-bottom:30px;
+}
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+gap:25px;
+}
+.product{
+background:white;
+padding:15px;
+text-align:center;
+border-radius:12px;
+box-shadow:0 3px 12px #00000015;
+}
+.product img{
+width:100%;
+height:190px;
+object-fit:cover;
+border-radius:8px;
+}
+.product h3{
+margin:15px 0 8px;
+}
+.price{
+color:#15803d;
+font-weight:bold;
+margin:10px;
+}
+.btn{
+display:inline-block;
+background:#172554;
+color:white;
+text-decoration:none;
+padding:11px 20px;
+border-radius:5px;
+margin-top:8px;
+}
+.btn:hover{
+background:#2563eb;
+}
+footer{
+background:#172554;
+color:white;
+text-align:center;
+padding:22px;
+margin-top:40px;
+}
+@media(max-width:600px){
+header{
+flex-direction:column;
+gap:15px;
+}
+nav a{
+margin:5px;
+}
+.hero h2{
+font-size:27px;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>ShopZone</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#categories">Categories</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<section class="hero" id="home">
+<h2>Welcome to ShopZone</h2>
+<p>Discover amazing products at affordable prices.</p>
+</section>
+<section class="categories" id="categories">
+<h2>Product Categories</h2>
+<span>Electronics</span>
+<span>Fashion</span>
+<span>Accessories</span>
+<span>Footwear</span>
+</section>
+<section class="products" id="products">
+<h2>Our Products</h2>
+<div class="product-grid">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Headphones">
+<h3>Wireless Headphones</h3>
+<p>High quality sound.</p>
+<p class="price">₹1,499</p>
+<a href="mailto:shop@example.com?subject=Headphones" class="btn">Enquire Now</a>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Watch">
+<h3>Classic Watch</h3>
+<p>Elegant everyday design.</p>
+<p class="price">₹999</p>
+<a href="mailto:shop@example.com?subject=Watch" class="btn">Enquire Now</a>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Shoes">
+<h3>Sports Shoes</h3>
+<p>Comfortable running shoes.</p>
+<p class="price">₹1,899</p>
+<a href="mailto:shop@example.com?subject=Shoes" class="btn">Enquire Now</a>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500" alt="Camera">
+<h3>Digital Camera</h3>
+<p>Capture your best moments.</p>
+<p class="price">₹4,999</p>
+<a href="mailto:shop@example.com?subject=Camera" class="btn">Enquire Now</a>
+</div>
+</div>
+</section>
+<footer id="contact">
+<h3>ShopZone Online Store</h3>
+<p>Email: shop@example.com</p>
+<p>© 2026 ShopZone. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
